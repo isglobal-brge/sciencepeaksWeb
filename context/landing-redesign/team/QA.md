@@ -32,3 +32,5 @@ Restored Diego M García as Scientific advisor from the previous landing, retain
 The six-person layout was visually inspected at 1440px, with measurements at 1280px showing all names and profile buttons aligned within half a pixel. Tablet layout was visually inspected at 768px; Diego’s expanded mobile profile was visually inspected at 390px, with additional overflow and collapsed-state measurements at 320px. No horizontal overflow was observed. All six images loaded. The original LinkedIn URL is preserved; Enter opens and Space closes Diego’s native disclosure. No browser errors occurred.
 
 ESLint, TypeScript and the final guarded production export passed. Local screenshots are in `tmp/diego-team-qa/`. Previous Lighthouse and axe results above belong to their original five-person build; they were not rerun for this change. The owned preview server and browser tab were stopped after QA. Changes remain local.
+
+The team update was subsequently published on 3 November 2026. See [production deployment verification](../DEPLOYMENT_2026-11-03.md) for the release pin and live desktop/mobile checks.

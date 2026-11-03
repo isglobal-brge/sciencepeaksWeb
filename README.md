@@ -1,6 +1,6 @@
 # SciencePeaks website
 
-The redesigned landing is live at [sciencepeaks.ai](https://sciencepeaks.ai/), with `www.sciencepeaks.ai` as its canonical hostname. The source and export are published on `main`; the production Nginx container and GitHub Pages export were both updated. [Deployment verification](context/landing-redesign/DEPLOYMENT_QA.md) records the 10 October release, live checks and rollback.
+The redesigned landing is live at [sciencepeaks.ai](https://sciencepeaks.ai/), with `www.sciencepeaks.ai` as its canonical hostname. The source and export are published on `main`; the production Nginx container and GitHub Pages export were both updated. [Latest deployment verification](context/landing-redesign/DEPLOYMENT_2026-11-03.md) records the 3 November branding/team release, live checks and rollback. [Previous release](context/landing-redesign/DEPLOYMENT_QA.md) records the original redesign deployment.
 
 The public landing page explains SciencePeaks’ wearable-based activity, physiology and fatigue/recovery follow-up for oncology care and professional sport. It includes product examples, professional workflows, an activity-volume explainer, FAQs and a demo enquiry form.
 

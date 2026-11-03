@@ -13,6 +13,11 @@
   font-size: 12px;
   color: #086674;
 }
+@media (max-width: 650px) {
+  .sp-legal-header .sp-brand img {
+    width: clamp(140px, 43vw, 200px);
+  }
+}
 .sp-legal-main {
   display: grid;
   grid-template-columns: 190px minmax(0, 800px);

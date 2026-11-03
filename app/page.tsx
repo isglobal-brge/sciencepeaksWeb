@@ -45,10 +45,10 @@ export const metadata: Metadata = {
     url: "https://www.sciencepeaks.ai/",
     images: [
       {
-        url: "/landing/social-preview.jpg",
+        url: "/landing/social-preview.png",
         width: 1200,
         height: 630,
-        alt: "SciencePeaks wearable activity and physiological trends connected for professional follow-up.",
+        alt: "SciencePeaks logo with the five-dot interval in vibrant teal.",
       },
     ],
   },
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SciencePeaks | A fuller picture of fatigue and recovery",
     description,
-    images: ["/landing/social-preview.jpg"],
+    images: ["/landing/social-preview.png"],
   },
 };
 

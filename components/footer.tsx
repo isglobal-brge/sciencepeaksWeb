@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "@phosphor-icons/react/ssr";
 import { CookieSettingsButton } from "@/components/landing/CookieSettingsButton";
+import { BrandLogo } from "@/components/landing/BrandLogo";
 
 export const legalPages = [
   { href: "/legal-notice/", label: "Legal Notice" },
@@ -15,15 +16,7 @@ export function Footer() {
       <div className="sp-wrap">
         <div className="sp-footer-top">
           <Link className="sp-brand" href="/">
-            <img
-              src="/logo.svg"
-              width="36"
-              height="34"
-              alt=""
-              loading="lazy"
-              decoding="async"
-            />
-            SciencePeaks
+            <BrandLogo background="dark" loading="lazy" />
           </Link>
           <p>A fuller picture of activity, fatigue and recovery.</p>
           <Link href="/#contact" className="sp-text-link">

@@ -119,15 +119,11 @@
 .sp-brand {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  font-weight: 700;
-  font-size: 23px;
-  letter-spacing: -1px;
-  white-space: nowrap;
+  flex-shrink: 0;
 }
 .sp-brand img {
-  width: 38px;
-  height: 36px;
+  width: 234px;
+  height: auto;
   object-fit: contain;
 }
 .sp-nav-links {
@@ -1486,8 +1482,8 @@ html[data-hero-visible="false"] .sp-hero-light {
   .sp-nav-links {
     gap: 20px;
   }
-  .sp-brand {
-    font-size: 21px;
+  .sp-brand img {
+    width: 220px;
   }
   .sp-hero {
     padding-top: 155px;
@@ -1541,9 +1537,6 @@ html[data-hero-visible="false"] .sp-hero-light {
     padding: 11px 17px;
     min-height: 67px;
     gap: 15px;
-  }
-  .sp-brand {
-    font-size: 21px;
   }
   .sp-nav-tools {
     display: flex;
@@ -1717,14 +1710,8 @@ html[data-hero-visible="false"] .sp-hero-light {
     padding: 10px 12px;
     min-height: 60px;
   }
-  .sp-brand {
-    font-size: 19px;
-    gap: 7px;
-    letter-spacing: -0.7px;
-  }
   .sp-brand img {
-    width: 31px;
-    height: 30px;
+    width: 200px;
   }
   .sp-menu-button {
     width: 44px;
@@ -2079,9 +2066,6 @@ html[data-hero-visible="false"] .sp-hero-light {
 @media (max-width: 360px) {
   .sp-wrap {
     width: calc(100% - 28px);
-  }
-  .sp-brand {
-    font-size: 17px;
   }
   .sp-actions {
     gap: 14px;

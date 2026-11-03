@@ -17,13 +17,13 @@ export const metadata: Metadata = {
     title,
     description,
     url,
-    images: ["/landing/social-preview.jpg"],
+    images: ["/landing/social-preview.png"],
   },
   twitter: {
     card: "summary_large_image",
     title,
     description,
-    images: ["/landing/social-preview.jpg"],
+    images: ["/landing/social-preview.png"],
   },
 };
 

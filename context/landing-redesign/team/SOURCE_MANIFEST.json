@@ -97,6 +97,25 @@
       "bytes": 23598,
       "sha256": "25b5ce8b5986264602d424067cb7803727e2f84326100fc6e6e153ffd940287b",
       "processing": "EXIF orientation and proportional WebP resize only; faces and photographic content preserved. Display crop controlled in CSS."
+    },
+    {
+      "name": "Diego M García",
+      "source": "Previous landing, components/team-section.tsx; restored at the user’s request on 3 November 2026.",
+      "asset_url": null,
+      "original_path": "public/pfp-diego.jpeg",
+      "original_dimensions": [
+        768,
+        768
+      ],
+      "original_sha256": "8ac899aa4320b2368b2d9117544c61103a13a9f83b34751d14eea887125f1154",
+      "public_path": "public/landing/team/diego.webp",
+      "dimensions": [
+        480,
+        480
+      ],
+      "bytes": 25190,
+      "sha256": "8c7ccada60cc2699c43130403369c981fb746826426f78b8d3f77027a49218da",
+      "processing": "EXIF orientation and proportional WebP resize only; faces and photographic content preserved. Display crop controlled in CSS."
     }
   ]
 }

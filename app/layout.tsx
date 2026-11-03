@@ -52,10 +52,10 @@ export const metadata: Metadata = {
     description,
     images: [
       {
-        url: "/landing/social-preview.jpg",
+        url: "/landing/social-preview.png",
         width: 1200,
         height: 630,
-        alt: "SciencePeaks: activity and physiology connected for professional follow-up.",
+        alt: "SciencePeaks logo with the five-dot interval in vibrant teal.",
       },
     ],
   },
@@ -63,11 +63,17 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SciencePeaks | Activity, fatigue and recovery",
     description,
-    images: ["/landing/social-preview.jpg"],
+    images: ["/landing/social-preview.png"],
   },
   icons: {
-    icon: [{ url: "/logo.svg", type: "image/svg+xml" }],
-    apple: "/logo.svg",
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-16.png", sizes: "16x16", type: "image/png" },
+      { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    other: [{ rel: "mask-icon", url: "/safari-pinned-tab.svg", color: "#077F8B" }],
   },
 };
 

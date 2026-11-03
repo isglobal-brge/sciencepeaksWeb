@@ -193,7 +193,7 @@ export function GarminIntegration() {
             >
               <div className="sp-garmin-workspace">
                 <div className="sp-garmin-workspace-title">
-                  <img src="/logo.svg" width="20" height="20" alt="" loading="lazy" />
+                  <img src="/favicon.svg" width="20" height="20" alt="" loading="lazy" />
                   <span>Professional review</span>
                 </div>
                 <ProductScreenshot

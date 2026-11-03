@@ -24,3 +24,11 @@ Updated the name to **Prof. Juan Ramón González** and the role to **Scientific
 The production build passed lint/type validation and static export. All 14 SEO/export checks passed again, with the full updated profile present in `out/index.html`. Focused browser checks covered 320, 390, 650, 768, 930, 1024, 1101, 1150, 1280 and 1440px, both collapsed and expanded: all 20 states passed without page/team overflow or clipped Juan Ramón text. All five portraits loaded, Enter opened the profile, Space closed it, and the biography remained available with JavaScript disabled. No browser errors or failed resource responses occurred.
 
 The existing UI was retained. Expanded mobile and desktop profiles were visually inspected. [Focused report](../../../tmp/team-profile-2026-10-10/report.json), [390px profile](../../../tmp/team-profile-2026-10-10/team-expanded-390.png) and [1440px profile](../../../tmp/team-profile-2026-10-10/team-expanded-1440.png) are local evidence. Lighthouse was not rerun for this copy change; the earlier scores describe their original build. The isolated test browser was closed, and the existing preview server was preserved. No production deployment was performed.
+
+## Diego restored — 3 November 2026
+
+Restored Diego M García as Scientific advisor from the previous landing, retaining his local portrait and LinkedIn URL. His 480px WebP is 25,190 bytes; source and derivative hashes are recorded in SOURCE_MANIFEST.json. A CSS crop aligns the portrait framing with the current team.
+
+The six-person layout was visually inspected at 1440px, with measurements at 1280px showing all names and profile buttons aligned within half a pixel. Tablet layout was visually inspected at 768px; Diego’s expanded mobile profile was visually inspected at 390px, with additional overflow and collapsed-state measurements at 320px. No horizontal overflow was observed. All six images loaded. The original LinkedIn URL is preserved; Enter opens and Space closes Diego’s native disclosure. No browser errors occurred.
+
+ESLint, TypeScript and the final guarded production export passed. Local screenshots are in `tmp/diego-team-qa/`. Previous Lighthouse and axe results above belong to their original five-person build; they were not rerun for this change. The owned preview server and browser tab were stopped after QA. Changes remain local.

@@ -7,7 +7,6 @@ const members = [
     name: "Prof. Juan Ramón González",
     firstName: "Juan Ramón",
     role: "Scientific direction & project lead",
-    position: "Co-founder",
     introduction: "Research Professor at ISGlobal. Health Analytics Hub coordinator. 220+ peer-reviewed publications.",
     biography:
       "Juan Ramón leads the SciencePeaks project and its scientific direction. He heads ISGlobal’s Bioinformatics in Genetic Epidemiology group and is an Adjunct Professor at the Autonomous University of Barcelona. His research brings statistical modelling and bioinformatics into cancer research, precision medicine and sport. He is an author of Omic Association Studies with R and Bioconductor and contributes to tools including SNPassoc and DataSHIELD for reproducible biomedical analysis. This expertise guides SciencePeaks’ analytical methods and the interpretation of activity and physiological records.",
@@ -21,7 +20,6 @@ const members = [
     name: "Dídac Cayuela Dolcet",
     firstName: "Dídac",
     role: "Technology & product",
-    position: "Co-founder",
     introduction: "Computer engineer and data scientist. Building the SciencePeaks platform.",
     biography:
       "Dídac leads technology and product, bringing engineering and data science together across the platform, wearable integrations and the user experience. He turns the scientific vision into software for participants and the professionals following them.",
@@ -45,6 +43,19 @@ const members = [
     photoCredit: "Portrait source: Col·legi Oficial de Metges de Tarragona (COMT).",
     width: 1024,
     height: 576,
+  },
+  {
+    id: "diego",
+    name: "Diego M García",
+    firstName: "Diego",
+    role: "Scientific advisor",
+    introduction: "Scientific advisor to the SciencePeaks project.",
+    biography:
+      "Diego contributes scientific advice to SciencePeaks. His role complements the team’s scientific direction, clinical guidance and technology development.",
+    profileUrl: "https://www.linkedin.com/in/diego-m-garcia-74b794268/",
+    profileLabel: "LinkedIn profile",
+    width: 480,
+    height: 480,
   },
   {
     id: "clara",
@@ -111,7 +122,9 @@ export function OurTeam() {
               </div>
 
               <div className="sp-team-identity">
-                <p className="sp-team-position">{member.position}</p>
+                {"position" in member && (
+                  <p className="sp-team-position">{member.position}</p>
+                )}
                 <h3 id={`team-${member.id}-name`}>{member.name}</h3>
                 <p className="sp-team-role">{member.role}</p>
                 <p className="sp-team-introduction">{member.introduction}</p>

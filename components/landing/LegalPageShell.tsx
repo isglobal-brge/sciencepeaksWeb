@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowLeft } from "@phosphor-icons/react/ssr";
 import { Footer, legalPages } from "@/components/footer";
+import { BrandLogo } from "./BrandLogo";
 import "./legal.css";
 
 export function LegalPageShell({
@@ -22,8 +23,7 @@ export function LegalPageShell({
           aria-label="Main navigation"
         >
           <Link className="sp-brand" href="/" aria-label="SciencePeaks home">
-            <img src="/logo.svg" width="38" height="36" alt="" />
-            <span>SciencePeaks</span>
+            <BrandLogo />
           </Link>
           <Link className="sp-legal-back" href="/">
             <ArrowLeft size={18} aria-hidden /> Back to Home

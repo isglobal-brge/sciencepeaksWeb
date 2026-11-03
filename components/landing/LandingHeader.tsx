@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, List, X } from "@phosphor-icons/react";
+import { BrandLogo } from "./BrandLogo";
 
 export function LandingHeader() {
   const [open, setOpen] = useState(false);
@@ -22,8 +23,7 @@ export function LandingHeader() {
     <header className="sp-header">
       <nav className="sp-nav sp-wrap" aria-label="Main navigation">
         <Link className="sp-brand" href="/" aria-label="SciencePeaks home">
-          <img src="/logo.svg" width="38" height="36" alt="" />
-          <span>SciencePeaks</span>
+          <BrandLogo />
         </Link>
         <div
           className={`sp-nav-links ${open ? "is-open" : ""}`}

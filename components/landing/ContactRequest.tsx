@@ -79,8 +79,9 @@ export function ContactRequest() {
         <select
           id="contact-setting"
           name="setting"
-          defaultValue="Oncology care"
+          defaultValue="Chronic disease care"
         >
+          <option>Chronic disease care</option>
           <option>Oncology care</option>
           <option>Professional sport</option>
           <option>Research or partnership</option>

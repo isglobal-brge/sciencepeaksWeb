@@ -1,13 +1,13 @@
 import { MetadataRoute } from "next";
+import { siteDescription, siteTitle } from "@/lib/site-metadata";
 
 export const dynamic = "force-static";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "SciencePeaks | Activity, fatigue and recovery",
+    name: siteTitle,
     short_name: "SciencePeaks",
-    description:
-      "Wearable activity, overnight physiology and personal context for fatigue and recovery follow-up.",
+    description: siteDescription,
     start_url: "/",
     display: "standalone",
     background_color: "#f5fafb",

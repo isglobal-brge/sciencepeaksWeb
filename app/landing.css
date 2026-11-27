@@ -235,6 +235,7 @@
   line-height: 1.14;
   letter-spacing: -3.5px;
   margin-top: 24px;
+  text-wrap: balance;
 }
 .sp-hero h1 em {
   display: inline-block;
@@ -1582,7 +1583,7 @@ html[data-hero-visible="false"] .sp-hero-light {
     padding-right: 0;
   }
   .sp-hero h1 {
-    font-size: 64px;
+    font-size: clamp(54px, 8.3vw, 64px);
     line-height: 1.13;
   }
   .sp-hero-lead {
@@ -2074,7 +2075,7 @@ html[data-hero-visible="false"] .sp-hero-light {
     font-size: 10px;
   }
   .sp-hero h1 {
-    font-size: 33px;
+    font-size: clamp(29px, 9.5vw, 33px);
     letter-spacing: -1.7px;
   }
   .sp-feature-visual {

@@ -29,19 +29,18 @@ import { OurTeam } from "@/components/landing/OurTeam";
 import { ContactRequest } from "@/components/landing/ContactRequest";
 import { ProductScreenshot } from "@/components/landing/ProductScreenshot";
 import { Footer } from "@/components/footer";
+import { siteDescription, siteTitle } from "@/lib/site-metadata";
 
-const description =
-  "SciencePeaks uses data science, machine learning and AI to connect wearable activity, overnight HRV and symptoms for oncology care and professional sport. Web, iOS and Android.";
 export const metadata: Metadata = {
-  title: "SciencePeaks | A fuller picture of activity, fatigue and recovery",
-  description,
+  title: siteTitle,
+  description: siteDescription,
   alternates: { canonical: "https://www.sciencepeaks.ai/" },
   openGraph: {
     type: "website",
     siteName: "SciencePeaks",
     locale: "en_GB",
-    title: "SciencePeaks | A fuller picture of fatigue and recovery",
-    description,
+    title: siteTitle,
+    description: siteDescription,
     url: "https://www.sciencepeaks.ai/",
     images: [
       {
@@ -54,8 +53,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SciencePeaks | A fuller picture of fatigue and recovery",
-    description,
+    title: siteTitle,
+    description: siteDescription,
     images: ["/landing/social-preview.png"],
   },
 };
@@ -154,8 +153,8 @@ export default function Home() {
         "@type": "WebPage",
         "@id": "https://www.sciencepeaks.ai/#webpage",
         url: "https://www.sciencepeaks.ai/",
-        name: "SciencePeaks | A fuller picture of activity, fatigue and recovery",
-        description,
+        name: siteTitle,
+        description: siteDescription,
         inLanguage: "en",
         isPartOf: { "@id": "https://www.sciencepeaks.ai/#website" },
         about: { "@id": "https://www.sciencepeaks.ai/#application" },
@@ -167,7 +166,7 @@ export default function Home() {
         url: "https://www.sciencepeaks.ai/",
         applicationCategory: "HealthApplication",
         operatingSystem: "Web, iOS, Android",
-        description,
+        description: siteDescription,
         publisher: { "@id": "https://www.sciencepeaks.ai/#organization" },
       },
     ],
@@ -189,18 +188,16 @@ export default function Home() {
           <div className="sp-hero-lines" aria-hidden />
           <div className="sp-wrap sp-hero-grid">
             <div className="sp-hero-copy">
-              <p className="sp-eyebrow">Oncology care + professional sport</p>
+              <p className="sp-eyebrow">Chronic disease care + professional sport</p>
               <h1 id="hero-title">
-                Fatigue deserves
-                <br />
+                Physical activity and fatigue deserve{" "}
                 <em>a fuller picture.</em>
               </h1>
               <p className="sp-hero-lead">
                 <strong>Data science. Machine learning. AI.</strong>{" "}
-                SciencePeaks turns wearable activity, overnight heart patterns
-                and symptoms into a connected view of fatigue and recovery.
-                Built for patients, athletes and the professionals who follow
-                them.
+                SciencePeaks pairs activity estimates from your watch with your
+                daily fatigue check-ins. You and your clinician or coach can
+                review both alongside your overnight heart patterns.
               </p>
               <p className="sp-hero-platforms">
                 Web <span aria-hidden>·</span> iOS <span aria-hidden>·</span>{" "}
@@ -368,9 +365,10 @@ export default function Home() {
                 <span>The same need to understand.</span>
               </h2>
               <p>
-                From life during treatment to a demanding training block,
-                fatigue has a context. The platform brings it into focus for the
-                person and the professional supporting them.
+                In chronic disease care, patients and clinicians can review
+                activity and fatigue between visits. In professional sport,
+                athletes and coaches can use the same record to discuss training
+                and recovery.
               </p>
             </div>
             <div className="sp-audience-grid">

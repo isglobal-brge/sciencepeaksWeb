@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import localFont from "next/font/local";
 import { CookieBanner } from "@/components/cookie-banner";
+import { siteDescription, siteTitle } from "@/lib/site-metadata";
 import "./globals.css";
 import "./landing.css";
 
@@ -21,16 +22,14 @@ const poppins = localFont({
   variable: "--font-poppins",
   display: "swap",
 });
-const description =
-  "Data science, machine learning and AI connecting wearable activity, overnight physiology and personal context for oncology care and professional sport.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.sciencepeaks.ai"),
   title: {
-    default: "SciencePeaks | Activity, fatigue and recovery",
+    default: siteTitle,
     template: "%s",
   },
-  description,
+  description: siteDescription,
   authors: [{ name: "SciencePeaks" }],
   creator: "SciencePeaks",
   publisher: "SciencePeaks",
@@ -48,8 +47,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_GB",
     siteName: "SciencePeaks",
-    title: "SciencePeaks | A fuller picture of fatigue and recovery",
-    description,
+    title: siteTitle,
+    description: siteDescription,
     images: [
       {
         url: "/landing/social-preview.png",
@@ -61,8 +60,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SciencePeaks | Activity, fatigue and recovery",
-    description,
+    title: siteTitle,
+    description: siteDescription,
     images: ["/landing/social-preview.png"],
   },
   icons: {
@@ -85,7 +84,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     name: "SciencePeaks",
     url: "https://www.sciencepeaks.ai/",
     logo: "https://www.sciencepeaks.ai/logo.svg",
-    description,
+    description: siteDescription,
   };
   return (
     <html lang="en">
